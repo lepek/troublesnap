@@ -1,0 +1,46 @@
+{"level":"info","time":"2025-07-14T22:30:14.181783Z","msg":"FLAG: --concurrency=\"0\""}
+{"level":"info","time":"2025-07-14T22:30:14.181819Z","msg":"FLAG: --domain=\"triton.svc.cluster.local\""}
+{"level":"info","time":"2025-07-14T22:30:14.181826Z","msg":"FLAG: --help=\"false\""}
+{"level":"info","time":"2025-07-14T22:30:14.181829Z","msg":"FLAG: --log_as_json=\"true\""}
+{"level":"info","time":"2025-07-14T22:30:14.181831Z","msg":"FLAG: --log_caller=\"\""}
+{"level":"info","time":"2025-07-14T22:30:14.181834Z","msg":"FLAG: --log_output_level=\"default:info\""}
+{"level":"info","time":"2025-07-14T22:30:14.181837Z","msg":"FLAG: --log_rotate=\"\""}
+{"level":"info","time":"2025-07-14T22:30:14.181839Z","msg":"FLAG: --log_rotate_max_age=\"30\""}
+{"level":"info","time":"2025-07-14T22:30:14.181842Z","msg":"FLAG: --log_rotate_max_backups=\"1000\""}
+{"level":"info","time":"2025-07-14T22:30:14.181844Z","msg":"FLAG: --log_rotate_max_size=\"104857600\""}
+{"level":"info","time":"2025-07-14T22:30:14.181847Z","msg":"FLAG: --log_stacktrace_level=\"default:none\""}
+{"level":"info","time":"2025-07-14T22:30:14.181853Z","msg":"FLAG: --log_target=\"[stdout]\""}
+{"level":"info","time":"2025-07-14T22:30:14.181855Z","msg":"FLAG: --meshConfig=\"./etc/istio/config/mesh\""}
+{"level":"info","time":"2025-07-14T22:30:14.181858Z","msg":"FLAG: --outlierLogPath=\"\""}
+{"level":"info","time":"2025-07-14T22:30:14.181860Z","msg":"FLAG: --profiling=\"true\""}
+{"level":"info","time":"2025-07-14T22:30:14.181863Z","msg":"FLAG: --proxyComponentLogLevel=\"misc:error\""}
+{"level":"info","time":"2025-07-14T22:30:14.181865Z","msg":"FLAG: --proxyLogLevel=\"warning\""}
+{"level":"info","time":"2025-07-14T22:30:14.181867Z","msg":"FLAG: --serviceCluster=\"istio-proxy\""}
+{"level":"info","time":"2025-07-14T22:30:14.181870Z","msg":"FLAG: --stsPort=\"0\""}
+{"level":"info","time":"2025-07-14T22:30:14.181872Z","msg":"FLAG: --templateFile=\"\""}
+{"level":"info","time":"2025-07-14T22:30:14.181875Z","msg":"FLAG: --tokenManagerPlugin=\"GoogleTokenExchange\""}
+{"level":"info","time":"2025-07-14T22:30:14.181890Z","msg":"FLAG: --vklog=\"0\""}
+{"level":"info","time":"2025-07-14T22:30:14.181893Z","msg":"Version 1.22-dev-4c10d782c33d25b2866f3354503c4d3953f175e9-dirty-Modified"}
+{"level":"info","time":"2025-07-14T22:30:14.181900Z","msg":"Set max file descriptors (ulimit -n) to: 1048576"}
+{"level":"info","time":"2025-07-14T22:30:14.182212Z","msg":"Proxy role","ips":["172.16.7.224"],"type":"sidecar","id":"poseidon-recheck-failed-patches-prod-29208660-8mwsh.triton","domain":"triton.svc.cluster.local"}
+{"level":"info","time":"2025-07-14T22:30:14.182472Z","msg":"Apply proxy config from env {\"concurrency\":2,\"tracing\":{},\"proxyMetadata\":{\"ISTIO_META_DNS_AUTO_ALLOCATE\":\"true\",\"ISTIO_META_DNS_CAPTURE\":\"true\",\"SECRET_TTL\":\"72h\"},\"terminationDrainDuration\":\"10s\",\"proxyStatsMatcher\":{},\"holdApplicationUntilProxyStarts\":true}\n"}
+{"level":"info","time":"2025-07-14T22:30:14.184823Z","msg":"Effective config: binaryPath: /usr/local/bin/envoy\nconcurrency: 2\nconfigPath: ./etc/istio/proxy\ncontrolPlaneAuthPolicy: MUTUAL_TLS\ndiscoveryAddress: istiod.istio-system.svc:15012\ndrainDuration: 45s\nholdApplicationUntilProxyStarts: true\nproxyAdminPort: 15000\nproxyMetadata:\n  ISTIO_META_DNS_AUTO_ALLOCATE: \"true\"\n  ISTIO_META_DNS_CAPTURE: \"true\"\n  SECRET_TTL: 72h\nproxyStatsMatcher: {}\nserviceCluster: istio-proxy\nstatNameLength: 189\nstatusPort: 15020\nterminationDrainDuration: 10s\ntracing: {}\n"}
+{"level":"info","time":"2025-07-14T22:30:14.184847Z","msg":"JWT policy is third-party-jwt"}
+{"level":"info","time":"2025-07-14T22:30:14.184851Z","msg":"using credential fetcher of JWT type in cluster.local trust domain"}
+{"level":"info","time":"2025-07-14T22:30:19.186492Z","msg":"timed out waiting for platform detection, treating it as Unknown"}
+{"level":"info","time":"2025-07-14T22:30:19.190440Z","msg":"Opening status port 15020"}
+{"level":"info","time":"2025-07-14T22:30:19.190542Z","scope":"dns","msg":"Starting local udp DNS server on 127.0.0.1:15053"}
+{"level":"info","time":"2025-07-14T22:30:19.190829Z","scope":"dns","msg":"Starting local tcp DNS server on 127.0.0.1:15053"}
+{"level":"info","time":"2025-07-14T22:30:19.190900Z","msg":"Workload SDS socket not found. Starting Istio SDS Server"}
+{"level":"info","time":"2025-07-14T22:30:19.190924Z","msg":"CA Endpoint istiod.istio-system.svc:15012, provider Citadel"}
+{"level":"info","time":"2025-07-14T22:30:19.190957Z","msg":"Using CA istiod.istio-system.svc:15012 cert with certs: var/run/secrets/istio/root-cert.pem"}
+{"level":"info","time":"2025-07-14T22:30:19.198833Z","scope":"ads","msg":"All caches have been synced up in 5.017512185s, marking server ready"}
+{"level":"info","time":"2025-07-14T22:30:19.199078Z","scope":"xdsproxy","msg":"Initializing with upstream address \"istiod.istio-system.svc:15012\" and cluster \"Kubernetes\""}
+{"level":"info","time":"2025-07-14T22:30:19.199131Z","scope":"sds","msg":"Starting SDS grpc server"}
+{"level":"info","time":"2025-07-14T22:30:19.199184Z","scope":"sds","msg":"Starting SDS server for workload certificates, will listen on \"./var/run/secrets/workload-spiffe-uds/socket\""}
+{"level":"info","time":"2025-07-14T22:30:19.200041Z","msg":"starting Http service at 127.0.0.1:15004"}
+{"level":"info","time":"2025-07-14T22:30:19.201447Z","msg":"Pilot SAN: [istiod.istio-system.svc]"}
+{"level":"info","time":"2025-07-14T22:30:19.204739Z","msg":"Starting proxy agent"}
+{"level":"info","time":"2025-07-14T22:30:19.204820Z","msg":"Envoy command: [-c etc/istio/proxy/envoy-rev.json --drain-time-s 45 --drain-strategy immediate --local-address-ip-version v4 --file-flush-interval-msec 1000 --disable-hot-restart --allow-unknown-static-fields -l warning --component-log-level misc:error --concurrency 2]"}
+{"time":"2025-07-14T22:30:19.281215Z","level":"warning","scope":"envoy main","msg":"Usage of the deprecated runtime key overload.global_downstream_max_connections, consider switching to `envoy.resource_monitors.downstream_connections` instead.This runtime key will be removed in future.","caller":"external/envoy/source/server/server.cc:835","thread":"24"}
+{"time":"2025-07-14T22:30:19.281752Z","level":"warning","scope":"envoy main","msg":"There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.downstream_connections` resource monitor.","caller":"external/envoy/source/server/server.cc:928","thread":"24"}

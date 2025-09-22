@@ -1,0 +1,18 @@
+
+2025/07/14 22:28:37 [35m/poseidon/poseidon-api/app/db.go:21
+[0m[31m[error] [0mfailed to initialize database, got error failed to connect to `user=poseidon database=poseidon`:
+	127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+	[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: cannot assign requested address
+	127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+	[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: cannot assign requested address
+panic: failed to connect to `user=poseidon database=poseidon`:
+		127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+		[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: cannot assign requested address
+		127.0.0.1:5432 (localhost): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+		[::1]:5432 (localhost): dial error: dial tcp [::1]:5432: connect: cannot assign requested address
+
+goroutine 1 [running]:
+poseidon/poseidon-api/app.NewDBConn(0xc0002c3680)
+	/poseidon/poseidon-api/app/db.go:24 +0x21f
+main.main()
+	/poseidon/poseidon-api/main.go:21 +0x27

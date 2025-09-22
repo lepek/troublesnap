@@ -1,0 +1,214 @@
+{"level":"info","time":"2025-07-14T22:20:13.217412Z","msg":"FLAG: --concurrency=\"0\""}
+{"level":"info","time":"2025-07-14T22:20:13.217450Z","msg":"FLAG: --domain=\"triton.svc.cluster.local\""}
+{"level":"info","time":"2025-07-14T22:20:13.217455Z","msg":"FLAG: --help=\"false\""}
+{"level":"info","time":"2025-07-14T22:20:13.217458Z","msg":"FLAG: --log_as_json=\"true\""}
+{"level":"info","time":"2025-07-14T22:20:13.217460Z","msg":"FLAG: --log_caller=\"\""}
+{"level":"info","time":"2025-07-14T22:20:13.217463Z","msg":"FLAG: --log_output_level=\"default:info\""}
+{"level":"info","time":"2025-07-14T22:20:13.217465Z","msg":"FLAG: --log_rotate=\"\""}
+{"level":"info","time":"2025-07-14T22:20:13.217468Z","msg":"FLAG: --log_rotate_max_age=\"30\""}
+{"level":"info","time":"2025-07-14T22:20:13.217471Z","msg":"FLAG: --log_rotate_max_backups=\"1000\""}
+{"level":"info","time":"2025-07-14T22:20:13.217474Z","msg":"FLAG: --log_rotate_max_size=\"104857600\""}
+{"level":"info","time":"2025-07-14T22:20:13.217476Z","msg":"FLAG: --log_stacktrace_level=\"default:none\""}
+{"level":"info","time":"2025-07-14T22:20:13.217484Z","msg":"FLAG: --log_target=\"[stdout]\""}
+{"level":"info","time":"2025-07-14T22:20:13.217487Z","msg":"FLAG: --meshConfig=\"./etc/istio/config/mesh\""}
+{"level":"info","time":"2025-07-14T22:20:13.217489Z","msg":"FLAG: --outlierLogPath=\"\""}
+{"level":"info","time":"2025-07-14T22:20:13.217492Z","msg":"FLAG: --profiling=\"true\""}
+{"level":"info","time":"2025-07-14T22:20:13.217497Z","msg":"FLAG: --proxyComponentLogLevel=\"misc:error\""}
+{"level":"info","time":"2025-07-14T22:20:13.217500Z","msg":"FLAG: --proxyLogLevel=\"warning\""}
+{"level":"info","time":"2025-07-14T22:20:13.217502Z","msg":"FLAG: --serviceCluster=\"istio-proxy\""}
+{"level":"info","time":"2025-07-14T22:20:13.217505Z","msg":"FLAG: --stsPort=\"0\""}
+{"level":"info","time":"2025-07-14T22:20:13.217507Z","msg":"FLAG: --templateFile=\"\""}
+{"level":"info","time":"2025-07-14T22:20:13.217510Z","msg":"FLAG: --tokenManagerPlugin=\"GoogleTokenExchange\""}
+{"level":"info","time":"2025-07-14T22:20:13.217513Z","msg":"FLAG: --vklog=\"0\""}
+{"level":"info","time":"2025-07-14T22:20:13.217517Z","msg":"Version 1.22-dev-4c10d782c33d25b2866f3354503c4d3953f175e9-dirty-Modified"}
+{"level":"info","time":"2025-07-14T22:20:13.217523Z","msg":"Set max file descriptors (ulimit -n) to: 1048576"}
+{"level":"info","time":"2025-07-14T22:20:13.217818Z","msg":"Proxy role","ips":["172.16.7.224"],"type":"sidecar","id":"poseidon-recheck-failed-patches-prod-29208660-8mwsh.triton","domain":"triton.svc.cluster.local"}
+{"level":"info","time":"2025-07-14T22:20:13.217910Z","msg":"Apply proxy config from env {\"concurrency\":2,\"tracing\":{},\"proxyMetadata\":{\"ISTIO_META_DNS_AUTO_ALLOCATE\":\"true\",\"ISTIO_META_DNS_CAPTURE\":\"true\",\"SECRET_TTL\":\"72h\"},\"terminationDrainDuration\":\"10s\",\"proxyStatsMatcher\":{},\"holdApplicationUntilProxyStarts\":true}\n"}
+{"level":"info","time":"2025-07-14T22:20:13.222072Z","msg":"Effective config: binaryPath: /usr/local/bin/envoy\nconcurrency: 2\nconfigPath: ./etc/istio/proxy\ncontrolPlaneAuthPolicy: MUTUAL_TLS\ndiscoveryAddress: istiod.istio-system.svc:15012\ndrainDuration: 45s\nholdApplicationUntilProxyStarts: true\nproxyAdminPort: 15000\nproxyMetadata:\n  ISTIO_META_DNS_AUTO_ALLOCATE: \"true\"\n  ISTIO_META_DNS_CAPTURE: \"true\"\n  SECRET_TTL: 72h\nproxyStatsMatcher: {}\nserviceCluster: istio-proxy\nstatNameLength: 189\nstatusPort: 15020\nterminationDrainDuration: 10s\ntracing: {}\n"}
+{"level":"info","time":"2025-07-14T22:20:13.222122Z","msg":"JWT policy is third-party-jwt"}
+{"level":"info","time":"2025-07-14T22:20:13.222127Z","msg":"using credential fetcher of JWT type in cluster.local trust domain"}
+{"level":"info","time":"2025-07-14T22:20:18.223579Z","msg":"timed out waiting for platform detection, treating it as Unknown"}
+{"level":"info","time":"2025-07-14T22:20:18.224564Z","msg":"Opening status port 15020"}
+{"level":"info","time":"2025-07-14T22:20:18.224642Z","scope":"dns","msg":"Starting local udp DNS server on 127.0.0.1:15053"}
+{"level":"info","time":"2025-07-14T22:20:18.225101Z","scope":"dns","msg":"Starting local tcp DNS server on 127.0.0.1:15053"}
+{"level":"info","time":"2025-07-14T22:20:18.225165Z","msg":"Workload SDS socket not found. Starting Istio SDS Server"}
+{"level":"info","time":"2025-07-14T22:20:18.225183Z","msg":"CA Endpoint istiod.istio-system.svc:15012, provider Citadel"}
+{"level":"info","time":"2025-07-14T22:20:18.225252Z","msg":"Using CA istiod.istio-system.svc:15012 cert with certs: var/run/secrets/istio/root-cert.pem"}
+{"level":"info","time":"2025-07-14T22:20:18.233425Z","scope":"ads","msg":"All caches have been synced up in 5.016440886s, marking server ready"}
+{"level":"info","time":"2025-07-14T22:20:18.233697Z","scope":"xdsproxy","msg":"Initializing with upstream address \"istiod.istio-system.svc:15012\" and cluster \"Kubernetes\""}
+{"level":"info","time":"2025-07-14T22:20:18.233731Z","scope":"sds","msg":"Starting SDS grpc server"}
+{"level":"info","time":"2025-07-14T22:20:18.233760Z","scope":"sds","msg":"Starting SDS server for workload certificates, will listen on \"./var/run/secrets/workload-spiffe-uds/socket\""}
+{"level":"info","time":"2025-07-14T22:20:18.234429Z","msg":"starting Http service at 127.0.0.1:15004"}
+{"level":"info","time":"2025-07-14T22:20:18.235614Z","msg":"Pilot SAN: [istiod.istio-system.svc]"}
+{"level":"info","time":"2025-07-14T22:20:18.236880Z","msg":"Starting proxy agent"}
+{"level":"info","time":"2025-07-14T22:20:18.236934Z","msg":"Envoy command: [-c etc/istio/proxy/envoy-rev.json --drain-time-s 45 --drain-strategy immediate --local-address-ip-version v4 --file-flush-interval-msec 1000 --disable-hot-restart --allow-unknown-static-fields -l warning --component-log-level misc:error --concurrency 2]"}
+{"time":"2025-07-14T22:20:18.314731Z","level":"warning","scope":"envoy main","msg":"Usage of the deprecated runtime key overload.global_downstream_max_connections, consider switching to `envoy.resource_monitors.downstream_connections` instead.This runtime key will be removed in future.","caller":"external/envoy/source/server/server.cc:835","thread":"26"}
+{"time":"2025-07-14T22:20:18.315260Z","level":"warning","scope":"envoy main","msg":"There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.downstream_connections` resource monitor.","caller":"external/envoy/source/server/server.cc:928","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:20:38.227164Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 104.48548ms"}
+{"level":"warn","time":"2025-07-14T22:20:38.332253Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 216.512912ms"}
+{"level":"warn","time":"2025-07-14T22:20:38.549805Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 365.662326ms"}
+{"level":"warn","time":"2025-07-14T22:20:38.916333Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 847.206718ms"}
+{"level":"error","time":"2025-07-14T22:20:39.764751Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:20:39.765397Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:20:39.765441Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:20:39.765451Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:20:59.766263Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 98.236205ms"}
+{"level":"warn","time":"2025-07-14T22:20:59.865347Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 189.474375ms"}
+{"level":"warn","time":"2025-07-14T22:21:00.055882Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 395.770375ms"}
+{"level":"warn","time":"2025-07-14T22:21:00.452768Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 879.686946ms"}
+{"level":"error","time":"2025-07-14T22:21:01.332927Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:21:01.333539Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:21:01.333590Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:21:01.333599Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:21:19.790727Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 41s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:21:21.333775Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 102.327735ms"}
+{"level":"warn","time":"2025-07-14T22:21:21.437240Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 183.953923ms"}
+{"level":"warn","time":"2025-07-14T22:21:21.621806Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 384.116882ms"}
+{"level":"warn","time":"2025-07-14T22:21:22.006530Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 857.228067ms"}
+{"level":"error","time":"2025-07-14T22:21:22.865064Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:21:22.865615Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:21:22.865659Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:21:22.865666Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:21:28.236920Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 107.671934ms"}
+{"time":"2025-07-14T22:21:28.237342Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 49s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:43573->172.20.0.10:53: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:21:28.344963Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 194.393776ms"}
+{"level":"warn","time":"2025-07-14T22:21:28.540474Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 381.983667ms"}
+{"level":"warn","time":"2025-07-14T22:21:28.923680Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 852.727693ms"}
+{"level":"error","time":"2025-07-14T22:21:29.777474Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:43573->172.20.0.10:53: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:21:29.778121Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:21:29.778167Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:43573->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:21:29.778193Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:43573->172.20.0.10:53: i/o timeout\""}
+{"time":"2025-07-14T22:21:48.575364Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 70s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:21:49.778570Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 108.86157ms"}
+{"level":"warn","time":"2025-07-14T22:21:49.887989Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 208.800684ms"}
+{"level":"warn","time":"2025-07-14T22:21:50.097516Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 364.703968ms"}
+{"level":"warn","time":"2025-07-14T22:21:50.463305Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 736.451077ms"}
+{"level":"error","time":"2025-07-14T22:21:51.200257Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:21:51.200750Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:21:51.200785Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:21:51.200794Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:22:11.201872Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 95.481349ms"}
+{"level":"warn","time":"2025-07-14T22:22:11.298265Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 213.771891ms"}
+{"level":"warn","time":"2025-07-14T22:22:11.512669Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 394.0927ms"}
+{"level":"warn","time":"2025-07-14T22:22:11.907135Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 832.922527ms"}
+{"level":"error","time":"2025-07-14T22:22:12.740470Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:22:12.741011Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:22:12.741059Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:22:12.741070Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:22:16.193756Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 97s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:22:32.741253Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 97.556853ms"}
+{"level":"warn","time":"2025-07-14T22:22:32.839648Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 188.782044ms"}
+{"level":"warn","time":"2025-07-14T22:22:33.029174Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 378.684438ms"}
+{"level":"warn","time":"2025-07-14T22:22:33.408098Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 778.491551ms"}
+{"level":"error","time":"2025-07-14T22:22:34.187173Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:22:34.187756Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:22:34.187805Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:22:34.187814Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:22:38.585356Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 120s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:59542->172.20.0.10:53: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:22:42.332130Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 105.882357ms"}
+{"level":"warn","time":"2025-07-14T22:22:42.438506Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 192.796994ms"}
+{"level":"warn","time":"2025-07-14T22:22:42.632053Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 379.262031ms"}
+{"level":"warn","time":"2025-07-14T22:22:43.011700Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 846.531344ms"}
+{"level":"error","time":"2025-07-14T22:22:43.859343Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:59542->172.20.0.10:53: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:22:43.859897Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:22:43.859937Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:59542->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:22:43.859946Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:59542->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:23:03.860615Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 108.355068ms"}
+{"level":"warn","time":"2025-07-14T22:23:03.970206Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 207.278772ms"}
+{"level":"warn","time":"2025-07-14T22:23:04.178742Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 367.458562ms"}
+{"level":"warn","time":"2025-07-14T22:23:04.546499Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 861.236153ms"}
+{"level":"error","time":"2025-07-14T22:23:05.408089Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:23:05.408587Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:23:05.408624Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:23:05.408632Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:23:25.409485Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 107.829924ms"}
+{"level":"warn","time":"2025-07-14T22:23:25.518171Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 204.801615ms"}
+{"level":"warn","time":"2025-07-14T22:23:25.723626Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 438.53015ms"}
+{"level":"warn","time":"2025-07-14T22:23:26.162340Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 838.330379ms"}
+{"time":"2025-07-14T22:23:26.782236Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 168s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"error","time":"2025-07-14T22:23:27.000939Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:23:27.001531Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:23:27.001578Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:23:27.001587Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:23:47.002700Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 102.286557ms"}
+{"level":"warn","time":"2025-07-14T22:23:47.106167Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 183.798936ms"}
+{"level":"warn","time":"2025-07-14T22:23:47.290775Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 385.414711ms"}
+{"level":"warn","time":"2025-07-14T22:23:47.676416Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 767.577098ms"}
+{"level":"error","time":"2025-07-14T22:23:48.444816Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:23:48.445421Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:23:48.445491Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:23:48.445503Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:24:04.574022Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 206s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:24:17.852730Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 97.935626ms"}
+{"level":"warn","time":"2025-07-14T22:24:17.951188Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 208.539238ms"}
+{"level":"warn","time":"2025-07-14T22:24:18.160623Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 434.490037ms"}
+{"level":"warn","time":"2025-07-14T22:24:18.595525Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 847.764713ms"}
+{"level":"error","time":"2025-07-14T22:24:19.443631Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53689->172.20.0.10:53: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:24:19.444188Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:24:19.444235Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53689->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:24:19.444247Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53689->172.20.0.10:53: i/o timeout\""}
+{"time":"2025-07-14T22:24:37.022133Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 238s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:25:11.686100Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 93.490735ms"}
+{"level":"warn","time":"2025-07-14T22:25:11.780738Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 213.64838ms"}
+{"level":"warn","time":"2025-07-14T22:25:11.995311Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 431.878915ms"}
+{"level":"warn","time":"2025-07-14T22:25:12.427444Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 864.311474ms"}
+{"level":"error","time":"2025-07-14T22:25:13.292890Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:25:13.293515Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:25:13.293568Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:25:13.293580Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:25:17.793518Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 279s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:25:45.592462Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 105.694781ms"}
+{"level":"warn","time":"2025-07-14T22:25:45.698919Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 182.716753ms"}
+{"level":"warn","time":"2025-07-14T22:25:45.882485Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 437.743046ms"}
+{"level":"warn","time":"2025-07-14T22:25:46.321069Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 802.906533ms"}
+{"level":"error","time":"2025-07-14T22:25:47.124226Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:41607->172.20.0.10:53: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:25:47.124744Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:25:47.124785Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:41607->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:25:47.124792Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:41607->172.20.0.10:53: i/o timeout\""}
+{"time":"2025-07-14T22:25:53.681309Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 315s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"time":"2025-07-14T22:26:37.790177Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 359s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53712->172.20.0.10:53: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:26:48.213374Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 109.723086ms"}
+{"level":"warn","time":"2025-07-14T22:26:48.323865Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 205.222751ms"}
+{"level":"warn","time":"2025-07-14T22:26:48.531583Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 427.664338ms"}
+{"level":"warn","time":"2025-07-14T22:26:48.960492Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 820.895054ms"}
+{"level":"error","time":"2025-07-14T22:26:49.781621Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53712->172.20.0.10:53: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:26:49.782213Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:26:49.782255Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53712->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:26:49.782262Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53712->172.20.0.10:53: i/o timeout\""}
+{"time":"2025-07-14T22:27:24.553973Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 406s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:27:30.923137Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 109.330773ms"}
+{"level":"warn","time":"2025-07-14T22:27:31.033609Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 190.313995ms"}
+{"level":"warn","time":"2025-07-14T22:27:31.225124Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 369.996309ms"}
+{"level":"warn","time":"2025-07-14T22:27:31.595653Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 802.864937ms"}
+{"level":"error","time":"2025-07-14T22:27:32.399585Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:27:32.400089Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:27:32.400125Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:27:32.400133Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:27:47.413392Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 429s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:28:17.794810Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 101.896936ms"}
+{"level":"warn","time":"2025-07-14T22:28:17.897266Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 182.218006ms"}
+{"level":"warn","time":"2025-07-14T22:28:18.079680Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 382.671502ms"}
+{"level":"warn","time":"2025-07-14T22:28:18.463601Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 740.346282ms"}
+{"level":"error","time":"2025-07-14T22:28:19.204694Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53763->172.20.0.10:53: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:28:19.205277Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:28:19.205318Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53763->172.20.0.10:53: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:28:19.205325Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:53763->172.20.0.10:53: i/o timeout\""}
+{"time":"2025-07-14T22:28:34.020177Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 475s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"time":"2025-07-14T22:29:01.278604Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 502s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"time":"2025-07-14T22:29:11.680125Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 513s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc on 172.20.0.10:53: read udp 172.16.7.224:41979->172.20.0.10:53: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"warn","time":"2025-07-14T22:29:44.412209Z","scope":"ca","msg":"ca request failed, starting attempt 1 in 102.475793ms"}
+{"level":"warn","time":"2025-07-14T22:29:44.515219Z","scope":"ca","msg":"ca request failed, starting attempt 2 in 213.591803ms"}
+{"level":"warn","time":"2025-07-14T22:29:44.729812Z","scope":"ca","msg":"ca request failed, starting attempt 3 in 398.376322ms"}
+{"level":"warn","time":"2025-07-14T22:29:45.128460Z","scope":"ca","msg":"ca request failed, starting attempt 4 in 795.599882ms"}
+{"level":"error","time":"2025-07-14T22:29:45.924494Z","scope":"citadelclient","msg":"failed to sign CSR: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"info","time":"2025-07-14T22:29:45.925142Z","scope":"citadelclient","msg":"recreated connection"}
+{"level":"error","time":"2025-07-14T22:29:45.925192Z","scope":"cache","msg":"resource:default failed to sign: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"level":"warn","time":"2025-07-14T22:29:45.925201Z","scope":"sds","msg":"failed to warm certificate: failed to generate workload certificate: create certificate: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\""}
+{"time":"2025-07-14T22:29:56.605584Z","level":"warning","scope":"envoy config","msg":"DeltaAggregatedResources gRPC config stream to xds-grpc closed since 558s ago: 14, connection error: desc = \"transport: Error while dialing: dial tcp: lookup istiod.istio-system.svc: i/o timeout\"","caller":"external/envoy/source/extensions/config_subscription/grpc/grpc_stream.h:193","thread":"26"}
+{"level":"info","time":"2025-07-14T22:30:13.912952Z","msg":"handling /drain, starting drain"}
+{"level":"info","time":"2025-07-14T22:30:13.913039Z","msg":"Agent draining proxy"}
+{"level":"info","time":"2025-07-14T22:30:13.926488Z","msg":"Status server has successfully terminated"}
+{"level":"info","time":"2025-07-14T22:30:13.926500Z","msg":"Agent draining Proxy for termination"}
+{"level":"info","time":"2025-07-14T22:30:13.926513Z","msg":"Agent already drained, exiting immediately"}
+{"level":"info","time":"2025-07-14T22:30:13.926520Z","msg":"Agent has successfully terminated"}
+{"level":"warn","time":"2025-07-14T22:30:13.926544Z","msg":"Aborting proxy"}

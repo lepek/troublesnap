@@ -1,0 +1,500 @@
+{"timestamp":"2025-07-14T21:00:10.891269597Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.902972997Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.908846407Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:10.922865467Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.933997057Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.934906607Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.937969247Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.941190927Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.943665007Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:10.947539767Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.956097747Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.956543207Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.960135117Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.960609177Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.961440387Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.966770507Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:10.967096987Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:10.970916477Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:10.971900917Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:10.977926377Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.982877377Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:10.993060897Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.997016677Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:10.998904447Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.002347587Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.006872587Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.015026947Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.035272867Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.042623267Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.055762627Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.073454887Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.076795087Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.078688637Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.081260037Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.083715277Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.084041757Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.089092597Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.089374547Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.092293287Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.095659987Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.097544897Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.100862887Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.108202667Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.112013557Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.113217707Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.115946747Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.124804977Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.129572317Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.138123296Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.143830787Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.144187467Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.146883127Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.148881117Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.158548937Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.160359027Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.164593447Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.165659167Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.165840436Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.168601156Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.169213077Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.171326557Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.176341067Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.187129647Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.187668757Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.187943257Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.192275336Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.192557907Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.201930627Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.210838956Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.211901016Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.221754716Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.226116036Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.230723187Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.232456807Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.237728607Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.242074317Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.257146567Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.262320227Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.262732967Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.281598607Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.286857746Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.287345986Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.292000516Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.296330436Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.297718616Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.300564067Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.304430347Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.306275907Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.308753367Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.311920067Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.313314096Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.314637976Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.320909947Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.321144947Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.322594566Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.323000206Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.325373707Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.327891667Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.328570276Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.330189816Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.333045707Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.333316336Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.342281226Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.366486836Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.368695636Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.372145086Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.372466456Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.379575486Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.381393946Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.387544966Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.392862267Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.406709716Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.412244696Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.415717996Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.420235216Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.428559696Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.428961116Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.429182856Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.429396787Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.430098656Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.434108486Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.435107676Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.435753006Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.437393396Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.437627526Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.439178156Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.442028956Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.442310996Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.446274376Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.447265427Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.451665806Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.453130816Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.470106146Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.475167776Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.486318396Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.501629956Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.504497416Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.504889636Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.508270406Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.510152456Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.510448896Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.512420036Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.514145556Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.521925446Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.528617466Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.529121846Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.532518966Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.538968766Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.543387536Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.544385886Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.549138716Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.554406616Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.557330266Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.562628156Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.570024926Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.572438586Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.575358466Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.578102276Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.580814396Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.582789766Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T21:00:11.585253886Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.586769546Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.589139616Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.591072416Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.591721916Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.593573476Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.593851506Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.596017806Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.598687506Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.655689306Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.660723266Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.672482016Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.678374706Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.681058676Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.685584676Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.689627226Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.693092586Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.695531986Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.699101166Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.699399086Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.703638186Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.711122576Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.715177986Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.717232286Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.720927836Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.725332096Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.726879976Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.730051396Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.732905156Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.733062166Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.736736706Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.738454496Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.741308086Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.776282886Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.781745126Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.804609206Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.810335506Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.811764556Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.813012575Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.816681746Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.818601486Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.836194736Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.842107035Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.851407155Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.856513856Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.863588076Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.868485455Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.868885815Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.869243846Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.870447175Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.874141015Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.874509546Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.877754826Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.881348406Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.881796395Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.886874615Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.887132515Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.964464515Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.970492375Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.976709535Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.982259965Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:11.983977085Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:11.989921875Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T21:00:12.108892095Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T21:00:12.114146995Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:08.907961405Z","level":"INFO","message":"Querying PR: 3756"}
+{"timestamp":"2025-07-14T22:00:08.914855835Z","level":"INFO","message":"Querying PR: 3754"}
+{"timestamp":"2025-07-14T22:00:08.929452035Z","level":"INFO","message":"Querying PR: 3755"}
+{"timestamp":"2025-07-14T22:00:09.110269765Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.111744365Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.112027865Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.123889304Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.124528704Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.126304684Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.439007976Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.470238415Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.598729055Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.604378245Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.630038705Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.636035045Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.663103815Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.669853895Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.678155975Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.692993455Z","level":"INFO","message":"Querying PR: 4972"}
+{"timestamp":"2025-07-14T22:00:09.694031565Z","level":"INFO","message":"Querying PR: 3762"}
+{"timestamp":"2025-07-14T22:00:09.694759455Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.697784215Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.704933945Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.708711335Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.712911275Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.719541775Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.725871284Z","level":"INFO","message":"Querying PR: 3757"}
+{"timestamp":"2025-07-14T22:00:09.729999815Z","level":"INFO","message":"Querying PR: 3764"}
+{"timestamp":"2025-07-14T22:00:09.731503635Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.736973925Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.737860785Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.738247765Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.744501275Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.750747105Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.811003205Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.822542315Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.824490625Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.830814955Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.833771775Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.837046775Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.837926655Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.840552355Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.845657495Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.847463615Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.851086435Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.855748284Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.865538395Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.871648804Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.872113364Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.873733755Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.878568765Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.879294675Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.881023245Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.885080725Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.885566485Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.886852385Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.889056175Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.891061204Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.891515924Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.891916024Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.893894175Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.897182444Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.897852595Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.898286364Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.900585604Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.906653184Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.909827045Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.910920325Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.915476845Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.915855105Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.925019675Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.930196925Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.930624855Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.933061915Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.936284484Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.936702175Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.937264105Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.937693685Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.940955595Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.941703505Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.953238915Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.953768815Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.958431975Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.958849535Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.962512015Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:09.965788495Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.969844575Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:09.971651935Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.974900525Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:09.982569945Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.000031275Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.002066595Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.003923745Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.007697815Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.008572764Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.015890715Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.016229975Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.016446015Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.019669815Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.022202125Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.022509565Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.022801165Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.023403964Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.025038184Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.027091814Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.029583994Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.031103934Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.032410734Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.035969554Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.039367025Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.040822154Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.048685385Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.053439645Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.053816314Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.055408834Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.055689705Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.062046224Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.077587834Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.085088774Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.085903125Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.092463194Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.121768394Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.122110724Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.125420674Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.127018974Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.127896504Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.132000904Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.132381134Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.138452084Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.141443534Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.144033014Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.145357064Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.145662254Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.150542705Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.150877645Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.154558435Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.156135245Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.168591685Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.168852545Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.171686385Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.173070915Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.184692815Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.187305115Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.189526225Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.192644885Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.193002965Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.197488915Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.204988975Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.208891375Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.209219415Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.213499285Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.218898695Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.222333435Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.224464855Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.235855925Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.241436495Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.241848105Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.242165205Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.248934725Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.249207505Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.256543865Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.260112385Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.260498585Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.261924194Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.263363185Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.266040575Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.268140245Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.269777025Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.273302635Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.278996125Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.313186595Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.314269845Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.315750075Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.319494805Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.319822925Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.321390965Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.333374975Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.336276465Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.339778605Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.340167945Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.341878235Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.342757965Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.345072475Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.348134905Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.368650095Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.375374905Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.378955635Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.379772225Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.380602295Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.385056315Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.385388505Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.391756145Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.399406914Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.402999595Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.405377215Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.407136045Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.410737115Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.413732395Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.419029435Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.427299174Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.428220554Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.428473894Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.429807214Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.429993625Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.433518405Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.433847034Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.435645174Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.440901715Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.454389765Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.454786345Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.460335205Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.461931745Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.463849085Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.465406874Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.469047554Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.483424685Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.491160245Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.492665215Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.495966325Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.497577685Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.502835525Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.508414865Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.509209214Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.513906574Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.514305185Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.521330145Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.521955485Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.529450674Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.533361185Z","level":"INFO","message":"Querying PR: 5419"}
+{"timestamp":"2025-07-14T22:00:10.542046154Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.547423415Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.553408475Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.557762515Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.559738674Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.564769754Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.568743645Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.573382625Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.575341065Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.580048014Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.588023305Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.593767515Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.597167554Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.603063375Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.604608214Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.609082074Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.622910754Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.627866694Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.636570005Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.637689334Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.640517294Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.641010965Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.642541974Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.644890754Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.661400434Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.662679434Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.667531694Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.667802274Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.672948025Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.677157834Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.678588674Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.681125405Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.681517994Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.682633835Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.683286475Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.686327825Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.687161265Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.687831265Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.694196765Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.695590054Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.698961564Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.700062714Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.721891185Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.722398525Z","level":"INFO","message":"The instantQueryURLPath is prometheus/api/v1/query"}
+{"timestamp":"2025-07-14T22:00:10.726639525Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}
+{"timestamp":"2025-07-14T22:00:10.726968655Z","level":"INFO","message":"Error executing query A: unable to create request: unable to add token: unable to make http call: invalid status code: 502, upstream connect error or disconnect/reset before headers. reset reason: protocol error"}

@@ -1,0 +1,83 @@
+{"level":"info","time":"2025-07-14T09:59:50.245739Z","msg":"FLAG: --concurrency=\"0\""}
+{"level":"info","time":"2025-07-14T09:59:50.245776Z","msg":"FLAG: --domain=\"triton.svc.cluster.local\""}
+{"level":"info","time":"2025-07-14T09:59:50.245781Z","msg":"FLAG: --help=\"false\""}
+{"level":"info","time":"2025-07-14T09:59:50.245784Z","msg":"FLAG: --log_as_json=\"true\""}
+{"level":"info","time":"2025-07-14T09:59:50.245786Z","msg":"FLAG: --log_caller=\"\""}
+{"level":"info","time":"2025-07-14T09:59:50.245789Z","msg":"FLAG: --log_output_level=\"default:info\""}
+{"level":"info","time":"2025-07-14T09:59:50.245791Z","msg":"FLAG: --log_rotate=\"\""}
+{"level":"info","time":"2025-07-14T09:59:50.245793Z","msg":"FLAG: --log_rotate_max_age=\"30\""}
+{"level":"info","time":"2025-07-14T09:59:50.245795Z","msg":"FLAG: --log_rotate_max_backups=\"1000\""}
+{"level":"info","time":"2025-07-14T09:59:50.245797Z","msg":"FLAG: --log_rotate_max_size=\"104857600\""}
+{"level":"info","time":"2025-07-14T09:59:50.245800Z","msg":"FLAG: --log_stacktrace_level=\"default:none\""}
+{"level":"info","time":"2025-07-14T09:59:50.245808Z","msg":"FLAG: --log_target=\"[stdout]\""}
+{"level":"info","time":"2025-07-14T09:59:50.245811Z","msg":"FLAG: --meshConfig=\"./etc/istio/config/mesh\""}
+{"level":"info","time":"2025-07-14T09:59:50.245813Z","msg":"FLAG: --outlierLogPath=\"\""}
+{"level":"info","time":"2025-07-14T09:59:50.245816Z","msg":"FLAG: --profiling=\"true\""}
+{"level":"info","time":"2025-07-14T09:59:50.245818Z","msg":"FLAG: --proxyComponentLogLevel=\"misc:error\""}
+{"level":"info","time":"2025-07-14T09:59:50.245820Z","msg":"FLAG: --proxyLogLevel=\"warning\""}
+{"level":"info","time":"2025-07-14T09:59:50.245822Z","msg":"FLAG: --serviceCluster=\"istio-proxy\""}
+{"level":"info","time":"2025-07-14T09:59:50.245825Z","msg":"FLAG: --stsPort=\"0\""}
+{"level":"info","time":"2025-07-14T09:59:50.245827Z","msg":"FLAG: --templateFile=\"\""}
+{"level":"info","time":"2025-07-14T09:59:50.245830Z","msg":"FLAG: --tokenManagerPlugin=\"GoogleTokenExchange\""}
+{"level":"info","time":"2025-07-14T09:59:50.245833Z","msg":"FLAG: --vklog=\"0\""}
+{"level":"info","time":"2025-07-14T09:59:50.245837Z","msg":"Version 1.22-dev-4c10d782c33d25b2866f3354503c4d3953f175e9-dirty-Modified"}
+{"level":"info","time":"2025-07-14T09:59:50.245848Z","msg":"Set max file descriptors (ulimit -n) to: 1048576"}
+{"level":"info","time":"2025-07-14T09:59:50.246104Z","msg":"Proxy role","ips":["172.16.7.47"],"type":"sidecar","id":"poseidon-api-dev-5984b686db-94hck.triton","domain":"triton.svc.cluster.local"}
+{"level":"info","time":"2025-07-14T09:59:50.246208Z","msg":"Apply proxy config from env {\"concurrency\":2,\"tracing\":{},\"proxyMetadata\":{\"ISTIO_META_DNS_AUTO_ALLOCATE\":\"true\",\"ISTIO_META_DNS_CAPTURE\":\"true\",\"SECRET_TTL\":\"72h\"},\"terminationDrainDuration\":\"10s\",\"proxyStatsMatcher\":{},\"holdApplicationUntilProxyStarts\":true}\n"}
+{"level":"info","time":"2025-07-14T09:59:50.250675Z","msg":"Effective config: binaryPath: /usr/local/bin/envoy\nconcurrency: 2\nconfigPath: ./etc/istio/proxy\ncontrolPlaneAuthPolicy: MUTUAL_TLS\ndiscoveryAddress: istiod.istio-system.svc:15012\ndrainDuration: 45s\nholdApplicationUntilProxyStarts: true\nproxyAdminPort: 15000\nproxyMetadata:\n  ISTIO_META_DNS_AUTO_ALLOCATE: \"true\"\n  ISTIO_META_DNS_CAPTURE: \"true\"\n  SECRET_TTL: 72h\nproxyStatsMatcher: {}\nserviceCluster: istio-proxy\nstatNameLength: 189\nstatusPort: 15020\nterminationDrainDuration: 10s\ntracing: {}\n"}
+{"level":"info","time":"2025-07-14T09:59:50.250738Z","msg":"JWT policy is third-party-jwt"}
+{"level":"info","time":"2025-07-14T09:59:50.250748Z","msg":"using credential fetcher of JWT type in cluster.local trust domain"}
+{"level":"info","time":"2025-07-14T09:59:50.253111Z","msg":"platform detected is GCP"}
+{"level":"info","time":"2025-07-14T09:59:50.254929Z","msg":"Opening status port 15020"}
+{"level":"info","time":"2025-07-14T09:59:50.255049Z","scope":"dns","msg":"Starting local udp DNS server on 127.0.0.1:15053"}
+{"level":"info","time":"2025-07-14T09:59:50.255253Z","scope":"dns","msg":"Starting local tcp DNS server on 127.0.0.1:15053"}
+{"level":"info","time":"2025-07-14T09:59:50.255312Z","msg":"Workload SDS socket not found. Starting Istio SDS Server"}
+{"level":"info","time":"2025-07-14T09:59:50.255332Z","msg":"CA Endpoint istiod.istio-system.svc:15012, provider Citadel"}
+{"level":"info","time":"2025-07-14T09:59:50.255365Z","msg":"Using CA istiod.istio-system.svc:15012 cert with certs: var/run/secrets/istio/root-cert.pem"}
+{"level":"info","time":"2025-07-14T09:59:50.267337Z","scope":"ads","msg":"All caches have been synced up in 21.930958ms, marking server ready"}
+{"level":"info","time":"2025-07-14T09:59:50.267663Z","scope":"xdsproxy","msg":"Initializing with upstream address \"istiod.istio-system.svc:15012\" and cluster \"Kubernetes\""}
+{"level":"info","time":"2025-07-14T09:59:50.267688Z","scope":"sds","msg":"Starting SDS grpc server"}
+{"level":"info","time":"2025-07-14T09:59:50.267724Z","scope":"sds","msg":"Starting SDS server for workload certificates, will listen on \"./var/run/secrets/workload-spiffe-uds/socket\""}
+{"level":"info","time":"2025-07-14T09:59:50.270192Z","msg":"starting Http service at 127.0.0.1:15004"}
+{"level":"info","time":"2025-07-14T09:59:50.275367Z","msg":"Pilot SAN: [istiod.istio-system.svc]"}
+{"level":"info","time":"2025-07-14T09:59:50.276833Z","msg":"Starting proxy agent"}
+{"level":"info","time":"2025-07-14T09:59:50.276944Z","msg":"Envoy command: [-c etc/istio/proxy/envoy-rev.json --drain-time-s 45 --drain-strategy immediate --local-address-ip-version v4 --file-flush-interval-msec 1000 --disable-hot-restart --allow-unknown-static-fields -l warning --component-log-level misc:error --concurrency 2]"}
+{"level":"info","time":"2025-07-14T09:59:50.333851Z","scope":"cache","msg":"generated new workload certificate","resourceName":"default","latency":66160655,"ttl":259199666156358}
+{"level":"info","time":"2025-07-14T09:59:50.333935Z","scope":"cache","msg":"Root cert has changed, start rotating root cert"}
+{"level":"info","time":"2025-07-14T09:59:50.333961Z","scope":"ads","msg":"XDS: Incremental Pushing ConnectedEndpoints:0 Version:"}
+{"level":"info","time":"2025-07-14T09:59:50.334080Z","scope":"cache","msg":"returned workload trust anchor from cache","ttl":259199665921688}
+{"time":"2025-07-14T09:59:50.346253Z","level":"warning","scope":"envoy main","msg":"Usage of the deprecated runtime key overload.global_downstream_max_connections, consider switching to `envoy.resource_monitors.downstream_connections` instead.This runtime key will be removed in future.","caller":"external/envoy/source/server/server.cc:835","thread":"22"}
+{"time":"2025-07-14T09:59:50.346825Z","level":"warning","scope":"envoy main","msg":"There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.downstream_connections` resource monitor.","caller":"external/envoy/source/server/server.cc:928","thread":"22"}
+{"level":"info","time":"2025-07-14T09:59:50.362167Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":1}
+{"level":"info","time":"2025-07-14T09:59:50.487963Z","scope":"ads","msg":"ADS: new connection for node:poseidon-api-dev-5984b686db-94hck.triton-1"}
+{"level":"info","time":"2025-07-14T09:59:50.488094Z","scope":"cache","msg":"returned workload certificate from cache","ttl":259199511910709}
+{"level":"info","time":"2025-07-14T09:59:50.488145Z","scope":"ads","msg":"ADS: new connection for node:poseidon-api-dev-5984b686db-94hck.triton-2"}
+{"level":"info","time":"2025-07-14T09:59:50.488512Z","scope":"cache","msg":"returned workload trust anchor from cache","ttl":259199511493959}
+{"level":"info","time":"2025-07-14T09:59:50.488570Z","scope":"ads","msg":"SDS: PUSH request for node:poseidon-api-dev-5984b686db-94hck.triton resources:1 size:13.6kB resource:default"}
+{"level":"info","time":"2025-07-14T09:59:50.488786Z","scope":"ads","msg":"SDS: PUSH request for node:poseidon-api-dev-5984b686db-94hck.triton resources:1 size:4.3kB resource:ROOTCA"}
+{"level":"info","time":"2025-07-14T09:59:56.256160Z","msg":"Readiness succeeded in 6.018400072s"}
+{"level":"info","time":"2025-07-14T09:59:56.256712Z","msg":"Envoy proxy is ready"}
+{"level":"info","time":"2025-07-14T10:27:28.513273Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":2}
+{"level":"info","time":"2025-07-14T10:55:58.681009Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":3}
+{"level":"info","time":"2025-07-14T11:27:20.261515Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":4}
+{"level":"info","time":"2025-07-14T11:59:31.553766Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":5}
+{"level":"info","time":"2025-07-14T12:27:56.226035Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":6}
+{"level":"info","time":"2025-07-14T13:00:30.461051Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":7}
+{"level":"info","time":"2025-07-14T13:30:46.517818Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":8}
+{"level":"info","time":"2025-07-14T14:03:27.366717Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":9}
+{"level":"info","time":"2025-07-14T14:32:08.773557Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":10}
+{"level":"info","time":"2025-07-14T15:02:52.230019Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":11}
+{"level":"info","time":"2025-07-14T15:35:58.703418Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":12}
+{"level":"info","time":"2025-07-14T16:05:07.538809Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":13}
+{"level":"info","time":"2025-07-14T16:35:08.766869Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":14}
+{"level":"info","time":"2025-07-14T17:02:30.977679Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":15}
+{"level":"info","time":"2025-07-14T17:35:40.316297Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":16}
+{"level":"info","time":"2025-07-14T18:06:41.767913Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":17}
+{"level":"info","time":"2025-07-14T18:37:25.009102Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":18}
+{"level":"info","time":"2025-07-14T19:04:46.344051Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":19}
+{"level":"info","time":"2025-07-14T19:36:03.339107Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":20}
+{"level":"info","time":"2025-07-14T20:04:48.997313Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":21}
+{"level":"info","time":"2025-07-14T20:35:26.419758Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":22}
+{"level":"info","time":"2025-07-14T21:07:27.077872Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":23}
+{"level":"info","time":"2025-07-14T21:37:47.591641Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":24}
+{"level":"info","time":"2025-07-14T22:06:33.966968Z","scope":"xdsproxy","msg":"connected to delta upstream XDS server: istiod.istio-system.svc:15012","id":25}

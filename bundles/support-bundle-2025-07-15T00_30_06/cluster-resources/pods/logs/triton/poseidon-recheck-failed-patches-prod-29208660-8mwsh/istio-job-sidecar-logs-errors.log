@@ -1,0 +1,2 @@
+failed to get log stream: container "istio-job-sidecar" in pod "poseidon-recheck-failed-patches-prod-29208660-8mwsh" is waiting to start: PodInitializing
+
